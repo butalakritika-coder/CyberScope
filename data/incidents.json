@@ -64,22 +64,17 @@
       }
     ],
     "techniques": [
-      {
-        "technique_id": "T1210",
-        "name": "Exploitation of Remote Services",
-        "source_ids": ["WAN-S004"]
-      },
-      {
-        "technique_id": "T1486",
-        "name": "Data Encrypted for Impact",
-        "source_ids": ["WAN-S004"]
-      },
-      {
-        "technique_id": "T1570",
-        "name": "Lateral Tool Transfer",
-        "source_ids": ["WAN-S004"]
-      }
-    ],
+  {
+    "technique_id": "T1210",
+    "name": "Exploitation of Remote Services",
+    "source_ids": ["WAN-S004"]
+  },
+  {
+    "technique_id": "T1486",
+    "name": "Data Encrypted for Impact",
+    "source_ids": ["WAN-S004"]
+  }
+],
     "sources": [
       {
         "source_id": "WAN-S001",
@@ -341,16 +336,16 @@
     }
   ],
   "techniques": [
-    {
-      "technique_id": "T1566.001",
-      "name": "Spearphishing: Spearphishing Attachment",
-      "source_ids": ["HYD-S002", "HYD-S003"]
-    },
-    {
-      "technique_id": "T1204.002",
-      "name": "User Execution: Malicious File",
-      "source_ids": ["HYD-S002", "HYD-S003"]
-    },
+   {
+  "technique_id": "T0865",
+  "name": "Spearphishing Attachment",
+  "source_ids": ["HYD-S002", "HYD-S003"]
+},
+{
+  "technique_id": "T0863",
+  "name": "User Execution",
+  "source_ids": ["HYD-S002", "HYD-S003"]
+},
     {
       "technique_id": "T1570",
       "name": "Lateral Tool Transfer",
@@ -526,15 +521,15 @@
   ],
   "techniques": [
     {
-      "technique_id": "T1133",
-      "name": "External Remote Services",
-      "source_ids": ["COL-S004"]
-    },
-    {
-      "technique_id": "T1078",
-      "name": "Valid Accounts",
-      "source_ids": ["COL-S004"]
-    },
+  "technique_id": "T0822",
+  "name": "External Remote Services",
+  "source_ids": ["COL-S004"]
+},
+{
+  "technique_id": "T0859",
+  "name": "Valid Accounts",
+  "source_ids": ["COL-S004"]
+},
     {
       "technique_id": "T1486",
       "name": "Data Encrypted for Impact",
@@ -622,7 +617,7 @@
   "techniques": [
   {
     "technique_id": "T0865",
-    "name": "Spearphishing",
+    "name": "Spearphishing Attachment",
     "source_ids": ["JBS-S005"]
   },
   {

@@ -203,7 +203,7 @@ class TestIncidentTechniqueComparison(unittest.TestCase):
             incidents, "INC-2017-WANNACRY"
         )
 
-        self.assertEqual(len(techniques), 3)
+        self.assertEqual(len(techniques), 2)
         self.assertEqual(
             techniques[0]["technique_id"], "T1210"
         )
