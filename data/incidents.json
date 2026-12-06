@@ -915,5 +915,116 @@
             "source_type": "threat_intelligence"
         }
     ]
+},
+{
+    "incident_id": "INC-2023-MOVEIT",
+    "name": "MOVEit Transfer Data Theft Campaign",
+    "category": "Data Breach",
+    "summary": "A major cyber campaign discovered in May 2023 in which the CL0P ransomware group exploited a zero-day SQL injection vulnerability (CVE-2023-34362) in Progress Software's MOVEit Transfer platform. Attackers deployed the LEMURLOOT web shell on vulnerable internet-facing systems and used it to access databases and steal sensitive information from organizations.",
+    "findings": [
+        {
+            "finding_id": "MOV-F001",
+            "claim": "The CL0P ransomware group began exploiting the MOVEit Transfer zero-day SQL injection vulnerability CVE-2023-34362 in May 2023.",
+            "evidence_status": "Confirmed",
+            "source_ids": ["MOV-S001", "MOV-S002"]
+        },
+        {
+            "finding_id": "MOV-F002",
+            "claim": "The vulnerability allowed unauthenticated attackers to access the MOVEit Transfer database through SQL injection.",
+            "evidence_status": "Confirmed",
+            "source_ids": ["MOV-S003", "MOV-S004"]
+        },
+        {
+            "finding_id": "MOV-F003",
+            "claim": "Attackers deployed a web shell named LEMURLOOT on vulnerable MOVEit Transfer web applications to maintain access and interact with the platform.",
+            "evidence_status": "Confirmed",
+            "source_ids": ["MOV-S001", "MOV-S002"]
+        },
+        {
+            "finding_id": "MOV-F004",
+            "claim": "LEMURLOOT enabled attackers to retrieve files, enumerate database information, and access system configuration details.",
+            "evidence_status": "Confirmed",
+            "source_ids": ["MOV-S001"]
+        },
+        {
+            "finding_id": "MOV-F005",
+            "claim": "The attackers used compromised MOVEit systems to steal sensitive information from affected organizations.",
+            "evidence_status": "Confirmed",
+            "source_ids": ["MOV-S001", "MOV-S002"]
+        },
+        {
+            "finding_id": "MOV-F006",
+            "claim": "CISA added CVE-2023-34362 to its Known Exploited Vulnerabilities catalog on June 2, 2023.",
+            "evidence_status": "Confirmed",
+            "source_ids": ["MOV-S003"]
+        }
+    ],
+    "techniques": [
+        {
+            "technique_id": "T1190",
+            "name": "Exploit Public-Facing Application",
+            "source_ids": ["MOV-S005"]
+        },
+        {
+            "technique_id": "T1505.003",
+            "name": "Web Shell",
+            "source_ids": ["MOV-S006"]
+        },
+        {
+            "technique_id": "T1059",
+            "name": "Command and Scripting Interpreter",
+            "source_ids": ["MOV-S001"]
+        }
+    ],
+    "sources": [
+        {
+            "source_id": "MOV-S001",
+            "title": "#StopRansomware: CL0P Ransomware Gang Exploits MOVEit Vulnerability",
+            "publisher": "CISA and FBI",
+            "url": "https://www.cisa.gov/sites/default/files/2023-06/aa23-158a-stopransomware-cl0p-ransomware-gang-exploits-moveit-vulnerability.pdf",
+            "published_date": "2023-06-07",
+            "source_type": "government_advisory"
+        },
+        {
+            "source_id": "MOV-S002",
+            "title": "Zero-Day Vulnerability in MOVEit Transfer Exploited for Data Theft",
+            "publisher": "Mandiant",
+            "url": "https://cloud.google.com/blog/topics/threat-intelligence/zero-day-moveit-data-theft",
+            "published_date": "2023-06-02",
+            "source_type": "threat_intelligence"
+        },
+        {
+            "source_id": "MOV-S003",
+            "title": "CVE-2023-34362 Detail",
+            "publisher": "National Vulnerability Database",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-34362",
+            "published_date": "2023-05-31",
+            "source_type": "vulnerability_database"
+        },
+        {
+            "source_id": "MOV-S004",
+            "title": "Critical Vulnerability in MOVEit Transfer",
+            "publisher": "CERT-EU",
+            "url": "https://cert.europa.eu/publications/security-advisories/2023-033/",
+            "published_date": "2023-06-02",
+            "source_type": "government_advisory"
+        },
+        {
+            "source_id": "MOV-S005",
+            "title": "Exploit Public-Facing Application - T1190",
+            "publisher": "MITRE ATT&CK",
+            "url": "https://attack.mitre.org/techniques/T1190/",
+            "published_date": null,
+            "source_type": "threat_intelligence"
+        },
+        {
+            "source_id": "MOV-S006",
+            "title": "Web Shell - T1505.003",
+            "publisher": "MITRE ATT&CK",
+            "url": "https://attack.mitre.org/techniques/T1505/003/",
+            "published_date": null,
+            "source_type": "threat_intelligence"
+        }
+    ]
 }
 ]
