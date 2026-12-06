@@ -709,5 +709,119 @@
   "source_type": "government_lab_technical_analysis"
 }
   ]
-}
+},
+  {
+    "incident_id": "INC-2017-EQUIFAX",
+    "name": "Equifax Data Breach",
+    "category": "Data Breach",
+    "summary": "A major cybersecurity breach discovered in September 2017 in which attackers exploited an Apache Struts vulnerability in Equifax's online dispute portal, accessed internal databases, and stole sensitive personal information belonging to approximately 148 million individuals.",
+
+    "findings": [
+      {
+        "finding_id": "EQU-F001",
+        "claim": "Attackers scanned Equifax systems to identify servers vulnerable to the Apache Struts vulnerability CVE-2017-5638.",
+        "evidence_status": "supported",
+        "source_ids": ["EQU-S001", "EQU-S002"]
+      },
+      {
+        "finding_id": "EQU-F002",
+        "claim": "Attackers exploited the Apache Struts vulnerability CVE-2017-5638 to gain unauthorized access to Equifax's online dispute portal.",
+        "evidence_status": "supported",
+        "source_ids": ["EQU-S001", "EQU-S002", "EQU-S003"]
+      },
+      {
+        "finding_id": "EQU-F003",
+        "claim": "Attackers deployed web shells on Equifax systems to obtain remote control over the compromised network.",
+        "evidence_status": "supported",
+        "source_ids": ["EQU-S001"]
+      },
+      {
+        "finding_id": "EQU-F004",
+        "claim": "Attackers discovered unencrypted usernames and passwords stored in a file and used these credentials to access additional Equifax databases.",
+        "evidence_status": "supported",
+        "source_ids": ["EQU-S001", "EQU-S002"]
+      },
+      {
+        "finding_id": "EQU-F005",
+        "claim": "Attackers executed approximately 9,000 database queries across 48 databases, successfully locating personally identifiable information.",
+        "evidence_status": "supported",
+        "source_ids": ["EQU-S001", "EQU-S002"]
+      },
+      {
+        "finding_id": "EQU-F006",
+        "claim": "Attackers extracted personal information in small increments using encrypted web protocols, and the intrusion remained undetected for approximately 76 days.",
+        "evidence_status": "supported",
+        "source_ids": ["EQU-S001", "EQU-S002"]
+      }
+    ],
+
+    "techniques": [
+      {
+        "technique_id": "T1190",
+        "name": "Exploit Public-Facing Application",
+        "source_ids": ["EQU-S004"]
+      },
+      {
+        "technique_id": "T1505.003",
+        "name": "Web Shell",
+        "source_ids": ["EQU-S005"]
+      },
+      {
+        "technique_id": "T1078",
+        "name": "Valid Accounts",
+        "source_ids": ["EQU-S006"]
+      }
+    ],
+
+    "sources": [
+      {
+        "source_id": "EQU-S001",
+        "title": "The Equifax Data Breach",
+        "publisher": "U.S. House Committee on Oversight and Government Reform",
+        "url": "https://oversight.house.gov/wp-content/uploads/2018/12/Equifax-Report.pdf",
+        "published_date": "2018-12-10",
+        "source_type": "government_investigation"
+      },
+      {
+        "source_id": "EQU-S002",
+        "title": "Data Protection: Actions Taken by Equifax and Federal Agencies in Response to the 2017 Breach",
+        "publisher": "U.S. Government Accountability Office",
+        "url": "https://www.gao.gov/assets/gao-18-559.pdf",
+        "published_date": "2018-08-30",
+        "source_type": "government_report"
+      },
+      {
+        "source_id": "EQU-S003",
+        "title": "Equifax Releases Details on Cybersecurity Incident",
+        "publisher": "Equifax",
+        "url": "https://investor.equifax.com/news-events/press-releases/detail/237/equifax-releases-details-on-cybersecurity-incident",
+        "published_date": "2017-09-15",
+        "source_type": "official_incident_disclosure"
+      },
+      {
+        "source_id": "EQU-S004",
+        "title": "Exploit Public-Facing Application, Technique T1190",
+        "publisher": "MITRE ATT&CK",
+        "url": "https://attack.mitre.org/techniques/T1190/",
+        "published_date": null,
+        "source_type": "threat_intelligence_framework"
+      },
+      {
+        "source_id": "EQU-S005",
+        "title": "Web Shell, Technique T1505.003",
+        "publisher": "MITRE ATT&CK",
+        "url": "https://attack.mitre.org/techniques/T1505/003/",
+        "published_date": null,
+        "source_type": "threat_intelligence_framework"
+      },
+      {
+        "source_id": "EQU-S006",
+        "title": "Valid Accounts, Technique T1078",
+        "publisher": "MITRE ATT&CK",
+        "url": "https://attack.mitre.org/techniques/T1078/",
+        "published_date": null,
+        "source_type": "threat_intelligence_framework"
+      }
+    ]
+  }
 ]
