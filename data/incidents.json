@@ -823,5 +823,97 @@
         "source_type": "threat_intelligence_framework"
       }
     ]
-  }
+  },
+  {
+    "incident_id": "INC-2020-SOLARWINDS",
+    "name": "SolarWinds Supply Chain Attack",
+    "category": "Supply Chain Attack",
+    "summary": "A major cyber espionage campaign discovered in December 2020. Attackers compromised the SolarWinds Orion software build process and inserted the SUNBURST backdoor into legitimate software updates. The compromised updates were distributed to thousands of customers, including government agencies and private organizations.",
+    "findings": [
+        {
+            "finding_id": "SOL-F001",
+            "claim": "Attackers compromised the SolarWinds software development environment and inserted malicious code into Orion software builds.",
+            "evidence_status": "Confirmed",
+            "source_ids": ["SOL-S001", "SOL-S002"]
+        },
+        {
+            "finding_id": "SOL-F002",
+            "claim": "The malicious SUNBURST backdoor was distributed through legitimate SolarWinds Orion software updates.",
+            "evidence_status": "Confirmed",
+            "source_ids": ["SOL-S001", "SOL-S002", "SOL-S003"]
+        },
+        {
+            "finding_id": "SOL-F003",
+            "claim": "Nearly 18,000 SolarWinds customers received affected software updates, although only a smaller subset experienced additional targeted activity.",
+            "evidence_status": "Confirmed",
+            "source_ids": ["SOL-S001"]
+        },
+        {
+            "finding_id": "SOL-F004",
+            "claim": "SUNBURST communicated with attacker-controlled infrastructure using web protocols and DNS-based command-and-control traffic.",
+            "evidence_status": "Confirmed",
+            "source_ids": ["SOL-S004"]
+        },
+        {
+            "finding_id": "SOL-F005",
+            "claim": "Attackers conducted follow-on operations that included reconnaissance, credential theft, lateral movement, and data exfiltration within compromised environments.",
+            "evidence_status": "Confirmed",
+            "source_ids": ["SOL-S001", "SOL-S002"]
+        }
+    ],
+    "techniques": [
+        {
+            "technique_id": "T1195.002",
+            "name": "Compromise Software Supply Chain",
+            "source_ids": ["SOL-S005"]
+        },
+        {
+            "technique_id": "T1071.001",
+            "name": "Web Protocols",
+            "source_ids": ["SOL-S004"]
+        }
+    ],
+    "sources": [
+        {
+            "source_id": "SOL-S001",
+            "title": "SolarWinds Corporation and Timothy G. Brown - SEC Complaint",
+            "publisher": "U.S. Securities and Exchange Commission",
+            "url": "https://www.sec.gov/files/litigation/complaints/2023/comp-pr2023-227.pdf",
+            "published_date": "2023-10-30",
+            "source_type": "government_investigation"
+        },
+        {
+            "source_id": "SOL-S002",
+            "title": "Advanced Persistent Threat Compromise of Government Agencies, Critical Infrastructure, and Private Sector Organizations",
+            "publisher": "CISA",
+            "url": "https://content.govdelivery.com/accounts/USDHSCISA/bulletins/2b1b32d",
+            "published_date": "2020-12-17",
+            "source_type": "government_advisory"
+        },
+        {
+            "source_id": "SOL-S003",
+            "title": "SolarWinds Security Advisory FAQ",
+            "publisher": "SolarWinds",
+            "url": "https://www.solarwinds.com/sa-overview/securityadvisory/faq",
+            "published_date": "2020-12-18",
+            "source_type": "official_incident_disclosure"
+        },
+        {
+            "source_id": "SOL-S004",
+            "title": "SUNBURST - Software S0559",
+            "publisher": "MITRE ATT&CK",
+            "url": "https://attack.mitre.org/software/S0559/",
+            "published_date": "2021-01-05",
+            "source_type": "threat_intelligence"
+        },
+        {
+            "source_id": "SOL-S005",
+            "title": "Compromise Software Supply Chain - T1195.002",
+            "publisher": "MITRE ATT&CK",
+            "url": "https://attack.mitre.org/techniques/T1195/002/",
+            "published_date": null,
+            "source_type": "threat_intelligence"
+        }
+    ]
+}
 ]
