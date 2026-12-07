@@ -756,22 +756,33 @@
     ],
 
     "techniques": [
-      {
+    {
         "technique_id": "T1190",
         "name": "Exploit Public-Facing Application",
-        "source_ids": ["EQU-S004"]
-      },
-      {
+        "source_ids": [
+            "EQU-S001",
+            "EQU-S002",
+            "EQU-S004"
+        ]
+    },
+    {
         "technique_id": "T1505.003",
         "name": "Web Shell",
-        "source_ids": ["EQU-S005"]
-      },
-      {
+        "source_ids": [
+            "EQU-S001",
+            "EQU-S005"
+        ]
+    },
+    {
         "technique_id": "T1078",
         "name": "Valid Accounts",
-        "source_ids": ["EQU-S006"]
-      }
-    ],
+        "source_ids": [
+            "EQU-S001",
+            "EQU-S002",
+            "EQU-S006"
+        ]
+    }
+],
 
     "sources": [
       {
